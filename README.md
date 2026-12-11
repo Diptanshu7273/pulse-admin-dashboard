@@ -1,6 +1,6 @@
 # Pulse: Responsive Admin Dashboard
 
-**[Live demo](https://diptanshu7273.github.io/pulse-admin-dashboard/)** · **[Source code](https://github.com/Diptanshu7273/pulse-admin-dashboard)**
+**[Live demo](https://pulse-admin-dashboard-nine.vercel.app)** · **[Source code](https://github.com/Diptanshu7273/pulse-admin-dashboard)** · [Mirror on GitHub Pages](https://diptanshu7273.github.io/pulse-admin-dashboard/)
 
 ![Pulse dashboard overview](docs/screenshots/overview.jpg)
 
@@ -22,7 +22,7 @@ It is built with **React only**. It uses no UI kit, chart library, router or ico
 | Icons | Inline SVG (`src/components/Icon.jsx`) |
 | Font | Plus Jakarta Sans from Google Fonts |
 | Build tool | Vite |
-| Hosting | GitHub Pages |
+| Hosting | Vercel (main), GitHub Pages (mirror) |
 
 ## Main features
 
@@ -87,9 +87,10 @@ Then open http://localhost:5173.
 npm run build     # production build in dist/
 npm run preview   # serve the build locally
 npm run deploy    # build and publish dist/ to the gh-pages branch (GitHub Pages)
+npx vercel --prod # deploy to Vercel (needs `npx vercel login` once)
 ```
 
-The build uses relative paths, so `dist/` also works on Vercel or Netlify without changes.
+Vercel detects Vite automatically: build command `npm run build`, output folder `dist`.
 
 ## Project structure
 
