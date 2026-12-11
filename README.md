@@ -1,3 +1,9 @@
+## Hire me
+
+I’m available for React landing pages, dashboards, and responsive frontend development.
+
+[Fiverr React Gig](https://www.fiverr.com/s/WeozA4E)
+
 # Pulse: Responsive Admin Dashboard
 
 **[Live demo](https://pulse-admin-dashboard-nine.vercel.app)** · **[Source code](https://github.com/Diptanshu7273/pulse-admin-dashboard)** · [Mirror on GitHub Pages](https://diptanshu7273.github.io/pulse-admin-dashboard/)
